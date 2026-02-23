@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: mcp-client
+
+# MCP Server Configuration
+mcp:
+  server:
+    base-url: http://localhost:8080/mcp
+    tool-name: askGemini

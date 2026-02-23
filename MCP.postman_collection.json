@@ -1,0 +1,168 @@
+{
+  "info": {
+    "_postman_id": "3cd3781c-f8ab-476b-8067-7a93fe3e217e",
+    "name": "MCP",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "9878644"
+  },
+  "item": [
+    {
+      "name": "MCPHostChat",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"prompt\": \"Is it a special day in Bengaluru, 17Feb2026\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/mcpHost/chat",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "mcpHost",
+            "chat"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "MCPServerGeminiSDKRequest",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"jsonrpc\":\"2.0\",\r\n    \"id\":1,\r\n    \"method\":\"tools/call\",\r\n    \"params\": {\r\n        \"name\": \"askGemini\",\r\n        \"arguments\": {\r\n            \"prompt\": \"What is special in BLR today\"\r\n        }\r\n    }\r\n  }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mcp/geminiServiceRequest",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "mcp",
+            "geminiServiceRequest"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "MCPServerGeminiSDKRequest1",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"jsonrpc\":\"2.0\",\r\n    \"id\":1,\r\n    \"method\":\"tools/call\",\r\n    \"params\": {\r\n        \"name\": \"askGemini\",\r\n        \"arguments\": {\r\n            \"query\": \"What is special in BLR today\"\r\n        }\r\n    }\r\n  }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mcp/geminiServiceRequest",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "mcp",
+            "geminiServiceRequest"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "MCPServerStringGeminiHTTPRequest",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"jsonrpc\":\"2.0\",\r\n    \"id\":1,\r\n    \"method\":\"tools/list\"\r\n  }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mcp/jsonAsString",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "mcp",
+            "jsonAsString"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "MCPgetToolsList",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"jsonrpc\":\"2.0\",\r\n    \"id\":1,\r\n    \"method\":\"tools/list\"\r\n    \r\n  }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/mcp/message",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "mcp",
+            "message"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
